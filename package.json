@@ -200,6 +200,20 @@
                     ".css.tpl"
                 ],
                 "configuration": "./gotemplate.configuration.json"
+            },
+            {
+                "id": "goxml",
+                "aliases": [
+                    "Golang xml Template",
+                    "goxml"
+                ],
+                "extensions": [
+                    ".xml",
+                    ".goxml",
+                    ".xml.tmpl",
+                    ".xml.tpl"
+                ],
+                "configuration": "./gotemplate.configuration.json"
             }
         ],
         "grammars": [
@@ -267,6 +281,11 @@
                 "language": "gocss",
                 "scopeName": "source.gocss",
                 "path": "./syntaxes/gocss.tmLanguage"
+            },
+            {
+                "language": "goxml",
+                "scopeName": "source.goxml",
+                "path": "./syntaxes/goxml.tmLanguage"
             }
         ]
     }
